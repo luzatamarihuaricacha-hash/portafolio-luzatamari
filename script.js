@@ -1,10 +1,10 @@
-const nombre = document.getElementById("nombre").value
+const nombre = document.getElementById("nombre");
 const correo = document.getElementById("correo");
 const mensaje = document.getElementById("mensaje");
 
 //document.getElementById("formulario-contacto")
 //.addEventListener("click",function (e) {
- //   console.console.log("Hola hicieron click en el formulario");
+//   console.console.log("Hola hicieron click en el formulario");
 //})
 document.getElementById("formulario-contacto")
 .addEventListener("submit",function(e) {
